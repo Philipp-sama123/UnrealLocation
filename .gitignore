@@ -1,0 +1,20 @@
+# Unreal
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+Build/*
+!Build/**/*.ico
+
+# Rider / VS
+*.sln
+*.VC.db
+*.VC.opendb
